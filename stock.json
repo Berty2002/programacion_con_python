@@ -1,0 +1,487 @@
+{
+    "Fideos": {
+        "categoria": "Almacen",
+        "precio": 3000000000,
+        "stock": 25
+    },
+    "Aceite": {
+        "categoria": "Almacen",
+        "precio": 3200,
+        "stock": 12
+    },
+    "Azucar": {
+        "categoria": "Almacen",
+        "precio": 1050,
+        "stock": 8
+    },
+    "Yerba": {
+        "categoria": "Almacen",
+        "precio": 3800,
+        "stock": 20
+    },
+    "Cafe": {
+        "categoria": "Almacen",
+        "precio": 4900,
+        "stock": 6
+    },
+    "Harina": {
+        "categoria": "Almacen",
+        "precio": 950,
+        "stock": 18
+    },
+    "Sal": {
+        "categoria": "Almacen",
+        "precio": 650,
+        "stock": 14
+    },
+    "Tomate": {
+        "categoria": "Almacen",
+        "precio": 750,
+        "stock": 30
+    },
+    "Lentejas": {
+        "categoria": "Almacen",
+        "precio": 850,
+        "stock": 9
+    },
+    "Atun": {
+        "categoria": "Almacen",
+        "precio": 1950,
+        "stock": 11
+    },
+    "Arvejas": {
+        "categoria": "Almacen",
+        "precio": 600,
+        "stock": 22
+    },
+    "Mayonesa": {
+        "categoria": "Almacen",
+        "precio": 1600,
+        "stock": 13
+    },
+    "Mostaza": {
+        "categoria": "Almacen",
+        "precio": 900,
+        "stock": 7
+    },
+    "Ketchup": {
+        "categoria": "Almacen",
+        "precio": 1400,
+        "stock": 5
+    },
+    "Vinagre": {
+        "categoria": "Almacen",
+        "precio": 800,
+        "stock": 10
+    },
+    "Polenta": {
+        "categoria": "Almacen",
+        "precio": 700,
+        "stock": 16
+    },
+    "Caldo": {
+        "categoria": "Almacen",
+        "precio": 850,
+        "stock": 24
+    },
+    "Mermelada": {
+        "categoria": "Almacen",
+        "precio": 1800,
+        "stock": 4
+    },
+    "Dulce": {
+        "categoria": "Almacen",
+        "precio": 1900,
+        "stock": 12
+    },
+    "Galletitas": {
+        "categoria": "Almacen",
+        "precio": 650,
+        "stock": 40
+    },
+    "Pan": {
+        "categoria": "Almacen",
+        "precio": 2400,
+        "stock": 6
+    },
+    "Bicarbonato": {
+        "categoria": "Almacen",
+        "precio": 500,
+        "stock": 3
+    },
+    "Choclo": {
+        "categoria": "Almacen",
+        "precio": 950,
+        "stock": 15
+    },
+    "Aceitunas": {
+        "categoria": "Almacen",
+        "precio": 1100,
+        "stock": 8
+    },
+    "Garbanzos": {
+        "categoria": "Almacen",
+        "precio": 900,
+        "stock": 11
+    },
+    "Crema": {
+        "categoria": "Almacen",
+        "precio": 1300,
+        "stock": 7
+    },
+    "Soja": {
+        "categoria": "Almacen",
+        "precio": 1750,
+        "stock": 5
+    },
+    "Leche": {
+        "categoria": "Almacen",
+        "precio": 2900,
+        "stock": 9
+    },
+    "Cacao": {
+        "categoria": "Almacen",
+        "precio": 2300,
+        "stock": 14
+    },
+    "Avena": {
+        "categoria": "Almacen",
+        "precio": 1150,
+        "stock": 10
+    },
+    "Te": {
+        "categoria": "Almacen",
+        "precio": 950,
+        "stock": 20
+    },
+    "Mate": {
+        "categoria": "Almacen",
+        "precio": 900,
+        "stock": 15
+    },
+    "Lavandina": {
+        "categoria": "Limpieza",
+        "precio": 1250,
+        "stock": 25
+    },
+    "Detergente": {
+        "categoria": "Limpieza",
+        "precio": 1900,
+        "stock": 14
+    },
+    "Jabon": {
+        "categoria": "Limpieza",
+        "precio": 4100,
+        "stock": 7
+    },
+    "Limpia-Pisos": {
+        "categoria": "Limpieza",
+        "precio": 1100,
+        "stock": 16
+    },
+    "Limpia-Metales": {
+        "categoria": "Limpieza",
+        "precio": 2100,
+        "stock": 8
+    },
+    "Esponja": {
+        "categoria": "Limpieza",
+        "precio": 450,
+        "stock": 50
+    },
+    "Rollos": {
+        "categoria": "Limpieza",
+        "precio": 1350,
+        "stock": 12
+    },
+    "Papel": {
+        "categoria": "Limpieza",
+        "precio": 1600,
+        "stock": 20
+    },
+    "Consorcio": {
+        "categoria": "Limpieza",
+        "precio": 850,
+        "stock": 35
+    },
+    "Residuos": {
+        "categoria": "Limpieza",
+        "precio": 650,
+        "stock": 42
+    },
+    "Suavizante": {
+        "categoria": "Limpieza",
+        "precio": 3100,
+        "stock": 5
+    },
+    "Blanco": {
+        "categoria": "Limpieza",
+        "precio": 550,
+        "stock": 28
+    },
+    "Limpia-Vidrios": {
+        "categoria": "Limpieza",
+        "precio": 1650,
+        "stock": 9
+    },
+    "Desengrasante": {
+        "categoria": "Limpieza",
+        "precio": 1800,
+        "stock": 6
+    },
+    "Lustramuebles": {
+        "categoria": "Limpieza",
+        "precio": 2300,
+        "stock": 4
+    },
+    "Pastilla": {
+        "categoria": "Limpieza",
+        "precio": 700,
+        "stock": 19
+    },
+    "Rejilla": {
+        "categoria": "Limpieza",
+        "precio": 500,
+        "stock": 24
+    },
+    "Pano": {
+        "categoria": "Limpieza",
+        "precio": 600,
+        "stock": 15
+    },
+    "Insecticida": {
+        "categoria": "Limpieza",
+        "precio": 3200,
+        "stock": 11
+    },
+    "Apresto": {
+        "categoria": "Limpieza",
+        "precio": 1950,
+        "stock": 3
+    },
+    "Virulana": {
+        "categoria": "Limpieza",
+        "precio": 480,
+        "stock": 22
+    },
+    "Guantes-M": {
+        "categoria": "Limpieza",
+        "precio": 1400,
+        "stock": 13
+    },
+    "Guantes-L": {
+        "categoria": "Limpieza",
+        "precio": 1400,
+        "stock": 10
+    },
+    "Alcohol": {
+        "categoria": "Limpieza",
+        "precio": 950,
+        "stock": 17
+    },
+    "Algodon": {
+        "categoria": "Limpieza",
+        "precio": 1100,
+        "stock": 8
+    },
+    "Quitamanchas": {
+        "categoria": "Limpieza",
+        "precio": 2700,
+        "stock": 5
+    },
+    "Liquido": {
+        "categoria": "Limpieza",
+        "precio": 4800,
+        "stock": 6
+    },
+    "Desodorante": {
+        "categoria": "Limpieza",
+        "precio": 1500,
+        "stock": 14
+    },
+    "Naftalina": {
+        "categoria": "Limpieza",
+        "precio": 650,
+        "stock": 2
+    },
+    "Limpia-Inodoros": {
+        "categoria": "Limpieza",
+        "precio": 1600,
+        "stock": 7
+    },
+    "Limpia-Alfombras": {
+        "categoria": "Limpieza",
+        "precio": 2900,
+        "stock": 4
+    },
+    "Alfajor": {
+        "categoria": "Quiosco",
+        "precio": 750,
+        "stock": 48
+    },
+    "Triple": {
+        "categoria": "Quiosco",
+        "precio": 1200,
+        "stock": 30
+    },
+    "Chupetin": {
+        "categoria": "Quiosco",
+        "precio": 150,
+        "stock": 100
+    },
+    "Chicles": {
+        "categoria": "Quiosco",
+        "precio": 500,
+        "stock": 65
+    },
+    "Beldent": {
+        "categoria": "Quiosco",
+        "precio": 550,
+        "stock": 50
+    },
+    "Caramelos": {
+        "categoria": "Quiosco",
+        "precio": 50,
+        "stock": 200
+    },
+    "Gomitas": {
+        "categoria": "Quiosco",
+        "precio": 400,
+        "stock": 80
+    },
+    "Pastillas": {
+        "categoria": "Quiosco",
+        "precio": 600,
+        "stock": 45
+    },
+    "Chocolate": {
+        "categoria": "Quiosco",
+        "precio": 2600,
+        "stock": 12
+    },
+    "Shot": {
+        "categoria": "Quiosco",
+        "precio": 2100,
+        "stock": 15
+    },
+    "Marroc": {
+        "categoria": "Quiosco",
+        "precio": 350,
+        "stock": 90
+    },
+    "Oblea": {
+        "categoria": "Quiosco",
+        "precio": 1100,
+        "stock": 24
+    },
+    "Turron": {
+        "categoria": "Quiosco",
+        "precio": 250,
+        "stock": 150
+    },
+    "Papas": {
+        "categoria": "Quiosco",
+        "precio": 1800,
+        "stock": 16
+    },
+    "Doritos": {
+        "categoria": "Quiosco",
+        "precio": 2100,
+        "stock": 11
+    },
+    "Cheetos": {
+        "categoria": "Quiosco",
+        "precio": 1600,
+        "stock": 14
+    },
+    "Pringles": {
+        "categoria": "Quiosco",
+        "precio": 3900,
+        "stock": 8
+    },
+    "Block": {
+        "categoria": "Quiosco",
+        "precio": 1300,
+        "stock": 20
+    },
+    "Kinder": {
+        "categoria": "Quiosco",
+        "precio": 1700,
+        "stock": 18
+    },
+    "Mogul": {
+        "categoria": "Quiosco",
+        "precio": 650,
+        "stock": 40
+    },
+    "Mentitas": {
+        "categoria": "Quiosco",
+        "precio": 40,
+        "stock": 300
+    },
+    "Barrita": {
+        "categoria": "Quiosco",
+        "precio": 450,
+        "stock": 35
+    },
+    "Pico-Dulce": {
+        "categoria": "Quiosco",
+        "precio": 200,
+        "stock": 120
+    },
+    "Coca": {
+        "categoria": "Quiosco",
+        "precio": 1500,
+        "stock": 24
+    },
+    "Sprite": {
+        "categoria": "Quiosco",
+        "precio": 1400,
+        "stock": 18
+    },
+    "Levite": {
+        "categoria": "Quiosco",
+        "precio": 1100,
+        "stock": 2
+    },
+    "Energizante": {
+        "categoria": "Quiosco",
+        "precio": 2200,
+        "stock": 14
+    },
+    "Cerveza": {
+        "categoria": "Quiosco",
+        "precio": 1300,
+        "stock": 36
+    },
+    "Guaymallen": {
+        "categoria": "Quiosco",
+        "precio": 450,
+        "stock": 85
+    },
+    "Nugaton": {
+        "categoria": "Quiosco",
+        "precio": 600,
+        "stock": 40
+    },
+    "Satur-Grasa": {
+        "categoria": "Quiosco",
+        "precio": 700,
+        "stock": 55
+    },
+    "Satur-Agre": {
+        "categoria": "Quiosco",
+        "precio": 700,
+        "stock": 40
+    },
+    "Mentos": {
+        "categoria": "Quiosco",
+        "precio": 650,
+        "stock": 32
+    },
+    "Figuritas": {
+        "categoria": "Quiosco",
+        "precio": 2200,
+        "stock": 1000
+    }
+}
